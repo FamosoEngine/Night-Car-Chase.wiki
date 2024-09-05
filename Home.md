@@ -1,1 +1,1 @@
-Welcome to the wiki of Famoso Engine!
+Welcome to the wiki of the game Midnight Car Chase developped by Famoso Engine!
